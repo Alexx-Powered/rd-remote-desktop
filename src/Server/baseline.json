@@ -1,0 +1,15 @@
+{
+  "/opt/rdv3/relay.py": null,
+  "/opt/rdv3/capture.py": null,
+  "/opt/rdv3/adaptive_v1.py": null,
+  "/opt/rdv3/access/access.py": null,
+  "/opt/rdv3/access/cold.py": null,
+  "/opt/rdv3/access/prepare_seat.py": null,
+  "/opt/rdv2/share.py": null,
+  "/opt/rdv2/shareclient.py": null,
+  "/opt/rdv2/gate.py": null,
+  "/opt/rdv3/plugins/libgstx264.so": null,
+  "/opt/rdv3/plugins/libgstx265.so": null,
+  "/opt/rdv3/lib/libx264.so.164": null,
+  "/opt/rdv3/lib/libx265.so.199": null
+}

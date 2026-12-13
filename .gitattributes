@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.ico binary
+src/Server/*.py -text
+src/baseline/*.py -text
